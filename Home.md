@@ -404,7 +404,9 @@ struct LockScreenBalanceProvider: IntentTimelineProvider {
             showBalance: false)
     }
     
-    func getSnapshot(for configuration: ConfigurationIntent, in context: Context, completion: @escaping (BalanceWidgetEntry) -> Void) {
+    func getSnapshot(for configuration: ConfigurationIntent, 
+                 in context: Context,
+                 completion: @escaping (BalanceWidgetEntry) -> Void) {
         BalanceWidgetEntry(
             date: Date(),
             widgetState: .normal,
@@ -412,7 +414,9 @@ struct LockScreenBalanceProvider: IntentTimelineProvider {
             showBalance: configuration.showBalance?.boolValue ?? false)
     }
     
-    func getTimeline(for configuration: ConfigurationIntent, in context: Context, completion: @escaping (Timeline<BalanceWidgetEntry>) -> Void) {
+    func getTimeline(for configuration: ConfigurationIntent, 
+                 in context: Context, 
+                 completion: @escaping (Timeline<BalanceWidgetEntry>) -> Void) {
         let fiveMinutes = Date().addingTimeInterval(300)
         balanceProvider.getBalance { balance in
             let entry = BalanceWidgetEntry(
