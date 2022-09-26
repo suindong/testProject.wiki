@@ -147,7 +147,7 @@ struct CircluarWidgetView: View {
                     .lineLimit(1)
                     .minimumScaleFactor(0.1)
             }
-        }.widgetURL(URL(string: "paypay://barcode"))
+        }.widgetURL(URL(string: "hoge://fuga"))
     }
 }
 ```
@@ -241,11 +241,11 @@ struct RectangularWidgetViewModel {
     var deeplinkUrl: URL? {
         switch entry.state {
         case .unlogin:
-            return URL(string: "paypay://unlogin")
+            return URL(string: "hoge://fuga")
         case .normal:
-            return URL(string: "paypay://normal")
+            return URL(string: "hoge://piyo")
         case .balance:
-            return URL(string: "paypay://balance")
+            return URL(string: "hoge://baz")
         }
     }
     
