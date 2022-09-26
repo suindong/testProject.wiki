@@ -467,7 +467,6 @@ Now we have two widgets `ShortcutWidget` and `BalanceWidget`, sometimes we need 
 struct PayPayWidgetBundle: WidgetBundle {
 
     var body: some Widget {
-        // workaround: https://developer.apple.com/forums/thread/711441
         return WidgetBundleBuilder.buildBlock(
             PaypayWidget(),
             OTBWidget(),
